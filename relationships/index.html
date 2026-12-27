@@ -889,6 +889,13 @@ document.addEventListener('DOMContentLoaded', function() {
             },
         
             {
+                id: 'VSCode',
+                name: 'VSCode',
+                symbolSize: 12,
+                value: 2
+            },
+        
+            {
                 id: 'SLAM',
                 name: 'SLAM',
                 symbolSize: 12,
@@ -907,13 +914,6 @@ document.addEventListener('DOMContentLoaded', function() {
                 name: 'WSL2',
                 symbolSize: 11,
                 value: 1
-            },
-        
-            {
-                id: 'VSCode',
-                name: 'VSCode',
-                symbolSize: 12,
-                value: 2
             },
         
             {
@@ -1269,6 +1269,24 @@ document.addEventListener('DOMContentLoaded', function() {
             },
         
             {
+                source: 'Linux',
+                target: 'VSCode',
+                value: 1,
+                lineStyle: {
+                    width: 1
+                }
+            },
+        
+            {
+                source: 'Ubuntu',
+                target: 'VSCode',
+                value: 1,
+                lineStyle: {
+                    width: 1
+                }
+            },
+        
+            {
                 source: 'SLAM',
                 target: 'Docker',
                 value: 1,
@@ -1289,24 +1307,6 @@ document.addEventListener('DOMContentLoaded', function() {
             {
                 source: 'Docker',
                 target: 'WSL2',
-                value: 1,
-                lineStyle: {
-                    width: 1
-                }
-            },
-        
-            {
-                source: 'Linux',
-                target: 'VSCode',
-                value: 1,
-                lineStyle: {
-                    width: 1
-                }
-            },
-        
-            {
-                source: 'Ubuntu',
-                target: 'VSCode',
                 value: 1,
                 lineStyle: {
                     width: 1
